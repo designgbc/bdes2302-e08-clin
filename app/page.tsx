@@ -14,7 +14,7 @@ export default async function Page() {
       {images?.map((image) => (
         <li key={image.id}>
           <h1>{image.name}</h1> 
-          <img class="h-30 w-30 object-cover mx-auto" src={image.url}/>
+          <img className="h-30 w-30 object-cover mx-auto" src={image.url}/>
           </li>
       ))}
     </ul>
